@@ -1,0 +1,15 @@
+
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Regression" verbose="1">
+
+    <test name="testonchrome">
+
+        <classes>
+            <class name="com.vtiger.runner.TestRunner"/>
+        </classes>
+    </test>
+
+
+</suite>
