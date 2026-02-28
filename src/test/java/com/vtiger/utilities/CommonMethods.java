@@ -61,13 +61,13 @@ public class CommonMethods {
     public void ElementDisplay(WebElement elm,String msg)
     {
         try{
-            wait.until(ExpectedConditions.visibilityOf(elm));
             elm.isDisplayed();
             basesteps.logger.pass(msg);
 
 
 
         } catch (Exception e) {
+            wait.until(ExpectedConditions.visibilityOf(elm));
             System.out.println(e.getMessage());
             basesteps.logger.fail("Element not display due to error" + e.getMessage()+getScreenshot());
         }

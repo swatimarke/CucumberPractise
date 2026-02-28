@@ -14,8 +14,8 @@ public class login_steps extends basesteps{
      public void getScenario(Scenario scenario) throws Exception {
 
         if(prop==null) {
-            readsetting();
-        }
+
+            readsetting();        }
         if(dt==null) {
             readdata();
         }
